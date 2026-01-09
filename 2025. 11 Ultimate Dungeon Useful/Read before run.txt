@@ -1,0 +1,9 @@
+Plan A: IntelliJ usage
+Open the Ultimate Dungeon Intellij through IntelliJ IDEA (any version later than 2025.2.4), go to the main and run the game. 
+
+Plan B: Jar Usage
+Run jar on your computer. JDK has to be later than JDK 21. 
+Sadly, I use some ascii unicode that sometimes cannot be read by the terminal. I could run it successfully in a Linux environment but not the Windows10 on mylaptop. 
+If that happened, please use the Plan A. Sorry for the inconvience. 
+
+Have fun in this tiny game!
